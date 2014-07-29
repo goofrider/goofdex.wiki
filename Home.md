@@ -1,16 +1,16 @@
 # goofdex
 
 
-* bower-search
-* bower-search-server
-* braumeister.org
-* brewformulas.org
+* [bower/search](https://github.com/bower/search)
+* [bower/search-server](https://github.com/bower/search-server)
+* [braumeister.org](https://github.com/koraktor/braumeister.org)
+* [brewformulas.org](https://github.com/zedtux/brewformulas.org)
 * github-lod
 * npm-registry-couchapp
-* npmsearch
+* [npmsearch](https://github.com/solids/npmsearch)
 * pypioncouch
-* rubygems-crawler
-* rubygems-search
+* [rubygems-crawler](https://github.com/openmosix/rubygems-crawler)
+* [rubygems-search](https://github.com/openmosix/rubygems-search)
 
 
 ## NPM registry on CouchDB 
