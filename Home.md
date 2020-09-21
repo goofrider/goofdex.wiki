@@ -1,5 +1,6 @@
 # goofdex
 
+[[Test Page]]
 
 * [bower/search](https://github.com/bower/search)
 * [bower/search-server](https://github.com/bower/search-server)
